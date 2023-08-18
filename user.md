@@ -1,0 +1,1 @@
+ansible -m user -a 'name=test group=test state=present' kyuubi-test
