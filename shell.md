@@ -1,0 +1,1 @@
+ansbile -m sell -a 'grep spark.sql.finalStage.adaptive.advisoryParititionSizeInBytes /opt/kyuubi/kyuubi/conf/kyuubi-defautls.conf' kyuubi -o
