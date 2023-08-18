@@ -1,8 +1,5 @@
-Welcome to the ansible-usage wiki!
+Ansible usage
 
-lineinfile 
+[lineinfile](https://github.com/hareee99/ansible-usage/wiki/lineinfile)
 
-ansible -m linefile -a 'regexp=compression state=absent path=/opt/kyuubi/kyuubi/conf/kyuubi-defaults.conf' kyuubi-eda -o
-
-ansible -m replace -a 'regexp=spark.sql.adaptive.advisoryPartitionSizeInBytes=256M replace=spark.sql.adaptive.advisoryPartitionSizeInBytes=410M path=/opt/kyuubi/kyuubi/conf/kyuubi-defaults.conf' kyuubi-eda -o
-
+[replace](https://github.com/hareee99/ansible-usage/wiki/replace)
