@@ -1,0 +1,1 @@
+ansible -m unarchive -a 'src=kyuubi-dist.tar.gz dest=/opt' kyuubi-test
