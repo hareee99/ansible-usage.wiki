@@ -1,0 +1,1 @@
+ansible -m linefile -a 'regexp=compression state=absent path=/opt/kyuubi/kyuubi/conf/kyuubi-defaults.conf' kyuubi-eda -o
