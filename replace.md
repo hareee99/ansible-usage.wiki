@@ -1,0 +1,1 @@
+ansible -m replace -a 'regexp=spark.sql.adaptive.advisoryPartitionSizeInBytes=256M replace=spark.sql.adaptive.advisoryPartitionSizeInBytes=410M path=/opt/kyuubi/kyuubi/conf/kyuubi-defaults.conf' kyuubi-eda -o
